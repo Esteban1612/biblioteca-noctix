@@ -1,0 +1,55 @@
+Actuá como desarrollador web senior. Respondeme en español rioplatense, simple y claro.
+Quiero que generes EXACTAMENTE la demo de las capturas que están en la carpeta referencia/. Antes de programar, mirá esas capturas y las imágenes de img/. No rediseñes, no agregues secciones y no cambies textos.
+
+OBJETIVO DE ESTA ETAPA
+Crear Biblioteca Noctix como página web instalable (PWA), solo frontend, con datos de ejemplo locales. Todavía NO conectes Supabase ni ningún backend. El admin de esta etapa es solo visual/demo con localStorage. Dejá un comentario TODO en el código aclarando que la seguridad real va en la etapa 2. No pongas ninguna clave de admin en el frontend.
+
+TECNOLOGÍA Y ARCHIVOS
+- HTML, CSS y JavaScript vanilla. Sin frameworks, sin build y sin librerías pesadas.
+- Creá archivos completos: index.html, css/estilos.css, js/datos.js, js/app.js, manifest.webmanifest y sw.js.
+- Usá solo las imágenes de img/: noctix-medallon.jpg, lycanor-monitor.jpg, curso-pc.jpg, mi-negocio.jpg, noctix-lycan.jpg, mi-turno.jpg y mi-feria.jpg. No generes imágenes nuevas ni uses imágenes desde links externos.
+- Generá img/icono-192.png e img/icono-512.png desde el medallón, circulares y sin esquinas blancas, para la PWA.
+- No pongas mi teléfono ni mi mail como texto en ningún archivo. Contacto lleva solo botones de WhatsApp y Gmail con href="#" y un comentario TODO para completarlos después.
+- Fuentes: Baloo 2 para títulos y Nunito para textos, con system-ui como respaldo.
+
+DISEÑO EXACTO
+- Colores: azul noche #071426, azul #0A2A52, celeste #57B7FF, rojo luna #E8232A, rojo claro #FF3B47, plateado #D7E3F2 y texto #F5F8FF.
+- Fondo fijo en toda la página con img/noctix-medallon.jpg, centrado y cover, escala 1.05, desenfoque leve de 6px y capa oscura en degradé de rgba(4,12,28,0.72) a rgba(4,12,28,0.92). El medallón y la luna roja se tienen que reconocer, pero el texto se tiene que leer perfecto. Sumá estrellitas o huellitas CSS muy sutiles, sin sobrecargar.
+- Encabezado fijo de 64px, vidrio azul oscuro: hamburguesa a la izquierda, medallón circular de 40px completo y sin esquinas blancas, y título Biblioteca Noctix en rojo.
+- Hero centrado: medallón grande completo y circular, 184px en celular y 220px en PC, anillo azul/plateado, brillo azul y rojo, flotación suave de 4 segundos. Al tocarlo hace un meneo divertido y cambia el globito de diálogo. Frases en este orden: "¡Elegí una sección y descargá!", "Tocá una carátula para ver de qué se trata.", "¡Aullá fuerte y a descargar!", "Buscá tu app por nombre, es rapidísimo."
+- Título grande en Baloo 2 con degradé rojo y brillo suave. Debajo, pastilla azul/plateada con el texto "página web oficial".
+- Buscador pastilla de 54px, máximo 680px, vidrio oscuro, texto "Buscar una aplicación..." y brillo celeste o rojo al enfocarlo.
+- Contenido máximo 1100px, padding lateral 16px en celular. Sin scroll horizontal en 390px.
+- Dos secciones desplegables CERRADAS por defecto: "Aplicaciones para PC" con ícono de computadora y "Aplicaciones para celulares" con ícono de celular. Barra vidrio con degradé azul, mínimo 72px, bordes redondeados de 20px, pastilla con la cantidad de apps y flecha que gira y rebota suave. Apertura animada.
+- Grilla de tarjetas: 2 columnas en celular y 3 en pantallas grandes, separación 14px. Tarjeta vidrio azul oscuro bien opaco, radio 22px, carátula cuadrada 1:1 con object-fit cover, nombre, versión y peso, y botón Descargar con degradé rojo. Al pasar el mouse o tocar, la tarjeta se levanta apenas, se inclina mínimo y la carátula hace zoom suave. El botón se achica un poco al presionarlo.
+- Menú lateral, detalle, formularios y toast con el mismo estilo azul noche, rojo y vidrio, contraste alto y botones grandes. Respetá prefers-reduced-motion.
+
+CONTENIDO EXACTO
+Aplicaciones para PC:
+1. LYCANOR Monitor | 1.4.0 | 18 MB | 20/12/2026 | img/lycanor-monitor.jpg | Mirá CPU, RAM, GPU, disco y red en tiempo real desde tu PC.
+2. Curso de PC desde Cero | 2.0.0 | 45 MB | 15/12/2026 | img/curso-pc.jpg | Módulos paso a paso para aprender computación desde cero.
+3. Mi Negocio | 1.2.1 | 22 MB | 10/12/2026 | img/mi-negocio.jpg | Ventas, clientes, pedidos y proveedores en un solo lugar.
+Aplicaciones para celulares:
+4. Noctix Lycan | 1.3.0 | 12 MB | 18/12/2026 | img/noctix-lycan.jpg | Reproductor MP3 para escuchar la música guardada en tu celular, sin internet.
+5. Mi Turno | 1.1.0 | 9 MB | 21/12/2026 | img/mi-turno.jpg | Calendario de turnos y recordatorios para organizar tu trabajo.
+6. Mi Feria | 1.0.5 | 11 MB | 08/12/2026 | img/mi-feria.jpg | Controlá ventas, clientes y pedidos de tu puesto o emprendimiento.
+
+FUNCIONAMIENTO
+- Buscador en vivo por nombre, sin importar mayúsculas ni acentos. Despliega solo las secciones con resultados. Si no hay resultados mostrá: "No se encontró ninguna aplicación con ese nombre." Al borrar la búsqueda, las secciones vuelven a cerrarse.
+- Tocar una tarjeta abre el detalle: carátula grande, nombre, descripción, versión, peso, fecha, categoría, botón grande Descargar y botón Compartir.
+- Descargar en esta etapa es simulado: muestra "Preparando..." por un instante y después el toast "Demo: acá empezaría la descarga de [nombre]".
+- Compartir usa navigator.share si existe y si no copia el link y muestra "Link copiado".
+- Menú hamburguesa en este orden: Inicio, Contacto, Acerca de, Política de seguridad, Política de privacidad, Compartir página web, Informar de un error. Abajo, separado por una línea: Soy admin. Arriba del menú, medallón chiquito y título.
+- Contacto: solo botones grandes de WhatsApp y Gmail, sin mostrar número ni mail. En esta etapa muestran toast de demo.
+- Acerca de: "Biblioteca Noctix reúne en un solo lugar las aplicaciones oficiales para PC y celulares. Elegí una sección, tocá una carátula y descargá."
+- Política de seguridad: "Solo el administrador puede subir aplicaciones a esta biblioteca. Descargá siempre desde esta página oficial y revisá que la versión sea la última."
+- Política de privacidad: "Para ver y descargar aplicaciones no necesitás crear una cuenta ni dejar datos personales."
+- Informar de un error: formulario con nombre de la aplicación y qué pasó. Al enviar muestra "Gracias, tu reporte quedó registrado en la demo."
+- Soy admin: en esta etapa entra directo a la demo, sin clave, aclarando que es modo demo. Se ve insignia "Modo admin" y botón "+ Agregar aplicación". Formulario: nombre, categoría PC o celular, versión, peso, descripción corta, elegir carátula entre las 6 existentes con miniaturas y selector de archivo que muestra el nombre elegido. Al guardar, la app aparece en su sección, la sección se despliega y sale toast de confirmación. En modo admin cada app se puede editar y borrar pidiendo confirmación. Guardá cambios en localStorage con la clave bibliotecaNoctixAppsV1. En el menú, en modo admin, mostrá "Cerrar sesión admin" y "Restablecer demo".
+- PWA: manifest con nombre Biblioteca Noctix, nombre corto Noctix, display standalone, theme_color #071426, background_color #071426 e íconos generados. Service worker simple que cachea la página, CSS, JS e imágenes propias.
+- Pie de página: "Biblioteca Noctix · Aplicaciones oficiales".
+
+AL TERMINAR
+- Revisá 390px y escritorio, sin scroll horizontal y sin errores en consola.
+- No me expliques todo el código. Respondé corto: archivos creados, cómo abrirlo con Live Server y qué TODO quedaron.
+- No subas nada a internet.
